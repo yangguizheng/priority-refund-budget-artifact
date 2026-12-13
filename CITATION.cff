@@ -5,6 +5,24 @@ type: software
 license: MIT
 version: 1.0.0
 date-released: 2026-12-13
+repository-code: "https://github.com/yangguizheng/priority-refund-budget-artifact"
 authors:
-  - family-names: "Author"
-    given-names: "Anonymous"
+  - family-names: "Tan"
+    given-names: "Kejiu"
+    orcid: "https://orcid.org/0009-0004-3140-8452"
+    affiliation: "Center for Modern Educational Technology, Hechi University"
+  - family-names: "Yang"
+    given-names: "Guizheng"
+    orcid: "https://orcid.org/0009-0006-6585-7015"
+    affiliation: "Center for Modern Educational Technology, Hechi University"
+  - family-names: "Luo"
+    given-names: "Chengdong"
+    orcid: "https://orcid.org/0009-0002-7519-886X"
+    affiliation: "Center for Modern Educational Technology, Hechi University"
+  - family-names: "Wang"
+    given-names: "Caixia"
+    affiliation: "Center for Modern Educational Technology, Hechi University"
+  - family-names: "Zhou"
+    given-names: "Jingsong"
+    orcid: "https://orcid.org/0009-0001-8501-4959"
+    affiliation: "Center for Modern Educational Technology, Hechi University"
