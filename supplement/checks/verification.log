@@ -1,0 +1,8 @@
+A input regeneration OK
+A 32 raw blocks, 6144 trajectories and paired answer scoring OK
+B C++ simulation identical
+B 95200 grid rows and seed contrasts OK
+C 6400 partition records and panel totals OK
+C contact replay, partition DP and window results OK
+D 13 process runs, including injected failures, and frame length checks OK
+S1-S4 LaTeX table sources OK
