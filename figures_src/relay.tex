@@ -1,0 +1,164 @@
+\documentclass[border=5pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{teal}{HTML}{0F766E}
+\definecolor{tealBg}{HTML}{ECFDF5}
+\definecolor{crimson}{HTML}{B91C1C}
+\definecolor{crimsonBg}{HTML}{FEF2F2}
+\definecolor{slate}{HTML}{475569}
+\definecolor{panelbg}{HTML}{F8FAFC}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\small,
+    >=Stealth,
+    stagehdr/.style={
+        font=\footnotesize\bfseries,
+        text=navy,
+        align=center,
+        inner sep=2pt
+    },
+    gw/.style={
+        rectangle, rounded corners=3.5pt,
+        draw=navy, line width=0.85pt,
+        fill=white,
+        minimum width=2.85cm, minimum height=1.32cm,
+        align=center, inner sep=4pt
+    },
+    gwRelay/.style={
+        gw, dashed, draw=slate, fill=panelbg
+    },
+    gwOk/.style={
+        gw, draw=teal, line width=1.0pt, fill=tealBg
+    },
+    gwFail/.style={
+        gw, draw=crimson, line width=1.0pt, fill=crimsonBg
+    },
+    badge/.style={
+        rectangle, rounded corners=2.5pt,
+        font=\scriptsize\bfseries, text=white,
+        inner xsep=5.5pt, inner ysep=2.0pt
+    },
+    msg/.style={
+        font=\scriptsize\bfseries,
+        fill=white, inner xsep=3pt, inner ysep=1.5pt, rounded corners=1.5pt
+    },
+    outcomeOk/.style={
+        rectangle, rounded corners=3.5pt,
+        draw=teal, line width=1.0pt, fill=tealBg,
+        text=teal, align=center, font=\footnotesize,
+        minimum width=2.95cm, minimum height=1.32cm, inner sep=4pt
+    },
+    outcomeFail/.style={
+        rectangle, rounded corners=3.5pt,
+        draw=crimson, line width=1.0pt, fill=crimsonBg,
+        text=crimson, align=center, font=\footnotesize,
+        minimum width=2.95cm, minimum height=1.32cm, inner sep=4pt
+    }
+]
+
+% Generous column coordinates for clean, collision-free arrows
+\def\xA{0.0}
+\def\xC{5.35}
+\def\xB{10.70}
+\def\xZ{16.45}
+
+% Generous lane separation
+\def\yTop{3.15}
+\def\yBot{0.0}
+
+% Clean stage headers well above top lane badge
+\node[stagehdr] at (\xA, \yTop+1.72) {1.\ Disconnected issuance\\[-1pt]\scriptsize\normalfont\color{slate}(global cap $B{=}3$, $q_i{=}1$ each)};
+\node[stagehdr] at (\xC, \yTop+1.72) {2.\ Two-hop relay merge\\[-1pt]\scriptsize\normalfont\color{slate}(intermediate site $C$, rank $2$)};
+\node[stagehdr] at (\xB, \yTop+1.72) {3.\ Local refund check\\[-1pt]\scriptsize\normalfont\color{slate}(evaluate $x < 1$ at site $B$)};
+\node[stagehdr] at (\xZ, \yTop+1.72) {4.\ Fresh request $Z$\\[-1pt]\scriptsize\normalfont\color{slate}(admission decision at $B$)};
+
+% ==================== TOP LANE: One-bit rule (T) ====================
+\node[gw] (A1) at (\xA, \yTop) {
+    \textbf{\color{navy}Gateway $A$} {\scriptsize\color{slate}(rank $0$)}\\[2pt]
+    {\scriptsize Issues $X$:\ $u_A{=}0,\ h_A{=}1$}\\
+    {\scriptsize Free credits:\ \textbf{0}}
+};
+
+\node[gwRelay] (C1) at (\xC, \yTop) {
+    \textbf{\color{slate}Relay $C$} {\scriptsize\color{slate}(rank $2$)}\\[2pt]
+    {\scriptsize Holds $Y$;\ receives $X$}\\
+    {\scriptsize Rounds:\ $\rho_2(0){=}2$}
+};
+
+\node[gwFail] (B1) at (\xB, \yTop) {
+    \textbf{\color{crimson}Gateway $B$} {\scriptsize\color{slate}(rank $1$)}\\[2pt]
+    {\scriptsize Issued $X$:\ sees $x{=}2 \not< 1$}\\
+    {\scriptsize \textbf{Keeps charge} ($h_B{=}1$)}
+};
+
+\node[outcomeFail] (Z1) at (\xZ, \yTop) {
+    \textbf{Request $Z$ DENIED}\\[2pt]
+    {\scriptsize Free credits at $B$: \textbf{0}}\\
+    {\scriptsize Released: $\{X,Y\}$ ($2 < B$)}
+};
+
+\draw[->, crimson, line width=1.15pt] (A1.east) -- (C1.west)
+    node[midway, above=4pt, msg, text=crimson] {1-bit: \texttt{true}}
+    node[midway, below=4pt, font=\scriptsize, text=slate] {certifies $\le 0$};
+
+\draw[->, crimson, line width=1.15pt] (C1.east) -- (B1.west)
+    node[midway, above=4pt, msg, text=crimson] {1-bit: \texttt{true}}
+    node[midway, below=4pt, font=\scriptsize, text=crimson] {certifies only $\le 2$};
+
+\draw[->, crimson, dashed, line width=1.0pt] (B1.east) -- (Z1.west)
+    node[midway, above=4pt, font=\scriptsize\bfseries, text=crimson] {0 credits};
+
+% ==================== BOTTOM LANE: Exact minimum (M) ====================
+\node[gw] (A2) at (\xA, \yBot) {
+    \textbf{\color{navy}Gateway $A$} {\scriptsize\color{slate}(rank $0$)}\\[2pt]
+    {\scriptsize Issues $X$:\ $u_A{=}0,\ h_A{=}1$}\\
+    {\scriptsize Free credits:\ \textbf{0}}
+};
+
+\node[gwRelay, draw=teal!75!black] (C2) at (\xC, \yBot) {
+    \textbf{\color{navy}Relay $C$} {\scriptsize\color{slate}(rank $2$)}\\[2pt]
+    {\scriptsize Holds $Y$;\ receives $X$}\\
+    {\scriptsize Stores:\ $u_C(X){=}0$}
+};
+
+\node[gwOk] (B2) at (\xB, \yBot) {
+    \textbf{\color{teal}Gateway $B$} {\scriptsize\color{slate}(rank $1$)}\\[2pt]
+    {\scriptsize Issued $X$:\ sees $x{=}0 < 1$}\\
+    {\scriptsize \textbf{Refunds} ($h_B{=}0$, $+1$ credit)}
+};
+
+\node[outcomeOk] (Z2) at (\xZ, \yBot) {
+    \textbf{Request $Z$ ADMITTED}\\[2pt]
+    {\scriptsize Spends reclaimed credit}\\
+    {\scriptsize Released: $\{X,Y,Z\}$ ($3 = B$)}
+};
+
+\draw[->, teal, line width=1.15pt] (A2.east) -- (C2.west)
+    node[midway, above=4pt, msg, text=teal] {rank: $0$}
+    node[midway, below=4pt, font=\scriptsize, text=slate] {certifies $\le 0$};
+
+\draw[->, teal, line width=1.15pt] (C2.east) -- (B2.west)
+    node[midway, above=4pt, msg, text=teal] {rank: $0$}
+    node[midway, below=4pt, font=\scriptsize, text=teal] {preserves $\le 0$};
+
+\draw[->, teal, line width=1.1pt] (B2.east) -- (Z2.west)
+    node[midway, above=4pt, font=\scriptsize\bfseries, text=teal] {$+1$ credit};
+
+% Lane background boxes and labels
+\begin{scope}[on background layer]
+    \node[rectangle, rounded corners=5pt, fill=crimsonBg!42, draw=crimson!35, line width=0.75pt,
+          fit=(A1)(C1)(B1)(Z1), inner xsep=10pt, inner ysep=13pt] (lane1) {};
+    \node[rectangle, rounded corners=5pt, fill=tealBg!42, draw=teal!35, line width=0.75pt,
+          fit=(A2)(C2)(B2)(Z2), inner xsep=10pt, inner ysep=13pt] (lane2) {};
+\end{scope}
+
+\node[badge, fill=crimson, anchor=west] at ([xshift=8pt, yshift=0pt]lane1.north west) {(a) One-bit rule ($\mathsf{T}$): witness precision lost at relay $C$};
+\node[badge, fill=teal, anchor=west] at ([xshift=8pt, yshift=0pt]lane2.north west) {(b) Exact minimum ($\mathsf{M}$): witness rank preserved across relay $C$};
+
+\end{tikzpicture}
+\end{document}

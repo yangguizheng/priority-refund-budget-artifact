@@ -1,0 +1,3 @@
+model,blocks,peak_allocated_bytes,block_seconds,unique_plans,logical_plans,unique_answers,logical_answers,unique_tokens
+4,16,10146521088,311.64001467084745,13329,61440,1454,3328,3619817
+7,16,16369890816,457.5148662821157,13426,61440,1460,3328,3963206

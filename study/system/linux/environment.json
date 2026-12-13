@@ -1,0 +1,13 @@
+{
+  "protocol": "be150f9721ad419d4d337f942390c485367e524e3ddb704eb784bd228107a55a",
+  "seed_order": 20261212,
+  "rounds": 18,
+  "quota": 24,
+  "machine": "x86_64",
+  "cpu_count": 24,
+  "os": "Linux",
+  "version": "6.8.0-151-generic",
+  "python": "3.12.3",
+  "sqlite": "3.45.1",
+  "perf_counter_resolution": 1e-09
+}

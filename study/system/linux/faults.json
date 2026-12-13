@@ -1,0 +1,118 @@
+{
+  "union": {
+    "read_pre": [],
+    "read_post": [
+      3
+    ],
+    "local_denied_known_and_new": true,
+    "retry_after_broken_frame_ns": 54887991,
+    "merge_pre": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "merge_post": [
+      [
+        3,
+        5
+      ],
+      [
+        3
+      ]
+    ],
+    "reused_slot_A_C_B": false,
+    "duplicate_unchanged_and_other_domain_denied": true,
+    "reused_after_direct_A_B": false
+  },
+  "threshold": {
+    "read_pre": [],
+    "read_post": [
+      3
+    ],
+    "local_denied_known_and_new": true,
+    "retry_after_broken_frame_ns": 48174426,
+    "merge_pre": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "merge_post": [
+      [
+        3,
+        5
+      ],
+      [
+        3
+      ]
+    ],
+    "reused_slot_A_C_B": false,
+    "duplicate_unchanged_and_other_domain_denied": true,
+    "reused_after_direct_A_B": true
+  },
+  "minimum": {
+    "read_pre": [],
+    "read_post": [
+      3
+    ],
+    "local_denied_known_and_new": true,
+    "retry_after_broken_frame_ns": 47387169,
+    "merge_pre": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "merge_post": [
+      [
+        3,
+        5
+      ],
+      []
+    ],
+    "reused_slot_A_C_B": true,
+    "duplicate_unchanged_and_other_domain_denied": true,
+    "reused_after_direct_A_B": true
+  },
+  "bitmap": {
+    "read_pre": [],
+    "read_post": [
+      3
+    ],
+    "local_denied_known_and_new": true,
+    "retry_after_broken_frame_ns": 47361021,
+    "merge_pre": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "merge_post": [
+      [
+        3,
+        5
+      ],
+      []
+    ],
+    "reused_slot_A_C_B": true,
+    "duplicate_unchanged_and_other_domain_denied": true,
+    "reused_after_direct_A_B": true
+  },
+  "central": {
+    "offline_connection_refused": true,
+    "read_pre": [],
+    "read_post": [
+      3
+    ],
+    "local_denied_known_and_new": true
+  }
+}

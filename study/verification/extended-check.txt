@@ -1,0 +1,7 @@
+Verified plans, cross-host digests, decisions and fault outcomes.
+Reaggregated both process logs.
+Replayed all eight methods and matched paired summaries.
+Rechecked combinatorial tests and decompressed measurements.
+Evidence checks passed. Disjoint order configurations: 1296
+Reproduced the 41-device results with the supplied contact input.
+All selected checks passed.

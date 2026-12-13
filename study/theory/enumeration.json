@@ -1,0 +1,67 @@
+{
+  "static_2": {
+    "graphs": 4,
+    "signed_partition_cases": 32,
+    "one_bit_exact_for_all_sources": 2,
+    "strong": 1,
+    "strong_one_bit": 1,
+    "worst_one_bit_extra": 0,
+    "min_buckets_1": 1
+  },
+  "static_3": {
+    "graphs": 64,
+    "signed_partition_cases": 2048,
+    "one_bit_exact_for_all_sources": 16,
+    "strong": 18,
+    "strong_one_bit": 10,
+    "worst_one_bit_extra": 1,
+    "min_buckets_1": 18
+  },
+  "static_4": {
+    "graphs": 4096,
+    "signed_partition_cases": 524288,
+    "one_bit_exact_for_all_sources": 512,
+    "strong": 1606,
+    "strong_one_bit": 392,
+    "worst_one_bit_extra": 2,
+    "min_buckets_2": 4,
+    "min_buckets_1": 1602
+  },
+  "dynamic_2_1": {
+    "schedules": 4,
+    "cases": 32,
+    "threshold_matches_M_at_deadline": 4
+  },
+  "dynamic_2_2": {
+    "schedules": 16,
+    "cases": 128,
+    "threshold_matches_M_at_deadline": 16
+  },
+  "dynamic_2_3": {
+    "schedules": 64,
+    "cases": 512,
+    "threshold_matches_M_at_deadline": 64
+  },
+  "dynamic_3_1": {
+    "schedules": 64,
+    "cases": 2048,
+    "threshold_matches_M_at_deadline": 64
+  },
+  "dynamic_3_2": {
+    "schedules": 4096,
+    "cases": 131072,
+    "threshold_matches_M_at_deadline": 3600,
+    "interleaved_request_sequences": 262144
+  },
+  "dynamic_3_3": {
+    "schedules": 262144,
+    "cases": 8388608,
+    "threshold_matches_M_at_deadline": 230464
+  },
+  "temporal_delay_examples": [
+    1,
+    8,
+    98,
+    998
+  ]
+}

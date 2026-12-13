@@ -1,0 +1,3 @@
+-r retrieval/requirements.txt
+z3-solver==4.13.3.0
+matplotlib==3.10.3

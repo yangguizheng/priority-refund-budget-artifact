@@ -1,0 +1,36 @@
+{
+  "final": {
+    "active": 352,
+    "panels": 352,
+    "uniform_failed": 325,
+    "uniform_missed_pairs": 2379,
+    "fitted_failures": 0,
+    "median_bits": 4.0,
+    "median_k_active": 10.0,
+    "bit_hist": {
+      "1": 7,
+      "2": 85,
+      "3": 42,
+      "4": 163,
+      "5": 55,
+      "6": 0
+    }
+  },
+  "prefix": {
+    "active": 352,
+    "panels": 352,
+    "uniform_failed": 327,
+    "uniform_missed_pairs": 2024,
+    "fitted_failures": 0,
+    "median_bits": 5.0,
+    "median_k_active": 23.0,
+    "bit_hist": {
+      "1": 6,
+      "2": 82,
+      "3": 39,
+      "4": 6,
+      "5": 203,
+      "6": 16
+    }
+  }
+}

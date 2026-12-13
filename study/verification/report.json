@@ -1,0 +1,16 @@
+{
+  "theory_protocol_sha256": "658ba999575d8c79496cd79dceb95b264c88d50ded7f2649363666e3bd4a015f",
+  "retrieval_protocol_sha256": "c1ae67b4108a89f0935962592bd45d6b6ba5b9f9c5011be1aec6670c5f285371",
+  "system_protocol_sha256": "be150f9721ad419d4d337f942390c485367e524e3ddb704eb784bd228107a55a",
+  "rows": 1495200,
+  "matched_digests": {
+    "measurements.csv": "439dd406a10568636ea118b565e1c59bf4ade24eb0dd4dbd45f0a9c41c14c3b0",
+    "distances.csv": "f4858d3f3faa57da27e7ac054fd0f552dede17fc2ef51db287945fdf43b8db1f",
+    "enumeration.json": "4a6569eba92b78269c81dc3a33936d15d902a7ac712b588a1e2872e955d3639c"
+  },
+  "runs_per_host": 54,
+  "matched_requests": 31104,
+  "matched_sync": 10368,
+  "matched_states": 1308,
+  "fault_outcomes_matched": true
+}

@@ -1,0 +1,85 @@
+{
+  "nodes": 41,
+  "start": 20733,
+  "last": 274883,
+  "events": 22459,
+  "windows": 11,
+  "rankings": 32,
+  "stats": {
+    "1": {
+      "full": 142427,
+      "reached": 127649,
+      "lost": 14778,
+      "lost_pct": 10.375841659235963,
+      "late": 53101,
+      "avg_arrival_round": 12.66258255058794,
+      "avg_additional_delay": 1.7644791576902288,
+      "avg_delay_if_later": 4.2416150354983895
+    },
+    "2": {
+      "full": 142427,
+      "reached": 131734,
+      "lost": 10693,
+      "lost_pct": 7.507705701868328,
+      "late": 30120,
+      "avg_arrival_round": 12.258224907768685,
+      "avg_additional_delay": 1.0941138961847359,
+      "avg_delay_if_later": 4.785258964143426
+    },
+    "4": {
+      "full": 142427,
+      "reached": 135579,
+      "lost": 6848,
+      "lost_pct": 4.808077120208953,
+      "late": 14614,
+      "avg_arrival_round": 11.955103666497024,
+      "avg_additional_delay": 0.5805102560130994,
+      "avg_delay_if_later": 5.385589161078418
+    },
+    "8": {
+      "full": 142427,
+      "reached": 138631,
+      "lost": 3796,
+      "lost_pct": 2.6652249924522753,
+      "late": 6313,
+      "avg_arrival_round": 11.78108792405739,
+      "avg_additional_delay": 0.2611897771782646,
+      "avg_delay_if_later": 5.735624900997941
+    },
+    "16": {
+      "full": 142427,
+      "reached": 140713,
+      "lost": 1714,
+      "lost_pct": 1.2034235081831435,
+      "late": 2384,
+      "avg_arrival_round": 11.697270330388806,
+      "avg_additional_delay": 0.10052376113081236,
+      "avg_delay_if_later": 5.933305369127517
+    },
+    "41": {
+      "full": 142427,
+      "reached": 142427,
+      "lost": 0,
+      "lost_pct": 0.0,
+      "late": 0,
+      "avg_arrival_round": 11.654279034171891,
+      "avg_additional_delay": 0.0,
+      "avg_delay_if_later": 0
+    }
+  },
+  "eligible": 288640,
+  "k_final": {
+    "min": 1.0,
+    "p25": 3.0,
+    "median": 10.0,
+    "p75": 14.0,
+    "max": 21.0
+  },
+  "k_every": {
+    "min": 1.0,
+    "p25": 3.75,
+    "median": 23.0,
+    "p75": 27.0,
+    "max": 35.0
+  }
+}

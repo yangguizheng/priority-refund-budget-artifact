@@ -1,0 +1,14 @@
+[
+  {
+    "os": "Darwin",
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "workers": 16
+  },
+  {
+    "os": "Linux",
+    "python": "3.12.3",
+    "sqlite": "3.45.1",
+    "workers": 16
+  }
+]

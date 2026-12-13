@@ -1,0 +1,30 @@
+{
+  "scifact": {
+    "corpus": 5183,
+    "queries": 300,
+    "positive_pairs": 339,
+    "requests": 36000,
+    "by_worker": [
+      9000,
+      9000,
+      9000,
+      9000
+    ],
+    "union": 21633,
+    "all_positive_recall": 0.9570000000000001
+  },
+  "nfcorpus": {
+    "corpus": 3633,
+    "queries": 323,
+    "positive_pairs": 12334,
+    "requests": 33784,
+    "by_worker": [
+      7202,
+      7202,
+      9690,
+      9690
+    ],
+    "union": 20421,
+    "all_positive_recall": 0.27886982878228966
+  }
+}

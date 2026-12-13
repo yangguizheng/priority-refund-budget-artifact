@@ -1,0 +1,20 @@
+{
+  "final": {
+    "panels": 320,
+    "reachable": 120985,
+    "onebit": 13105,
+    "previous": 6699,
+    "uniform": 5920,
+    "previous_failed": 254,
+    "uniform_failed": 232
+  },
+  "prefix": {
+    "panels": 320,
+    "reachable": 120985,
+    "onebit": 62919,
+    "previous": 21257,
+    "uniform": 18155,
+    "previous_failed": 233,
+    "uniform_failed": 218
+  }
+}

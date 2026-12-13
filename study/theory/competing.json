@@ -1,0 +1,331 @@
+{
+  "minimum": [
+    {
+      "op": "request",
+      "args": [
+        0,
+        "X"
+      ],
+      "result": "issue",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "X"
+      ],
+      "result": "issue",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        0,
+        2
+      ],
+      "result": "merge",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        2,
+        1
+      ],
+      "result": "merge",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "Y"
+      ],
+      "result": "issue",
+      "covered": [
+        "X",
+        "Y"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        0,
+        1
+      ],
+      "result": "merge",
+      "covered": [
+        "X",
+        "Y"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        2,
+        "Y"
+      ],
+      "result": "issue",
+      "covered": [
+        "X",
+        "Y"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "Z"
+      ],
+      "result": "deny",
+      "covered": [
+        "X",
+        "Y"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    }
+  ],
+  "threshold": [
+    {
+      "op": "request",
+      "args": [
+        0,
+        "X"
+      ],
+      "result": "issue",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "X"
+      ],
+      "result": "issue",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        0,
+        2
+      ],
+      "result": "merge",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        2,
+        1
+      ],
+      "result": "merge",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "Y"
+      ],
+      "result": "deny",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "op": "send",
+      "args": [
+        0,
+        1
+      ],
+      "result": "merge",
+      "covered": [
+        "X"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        2,
+        "Y"
+      ],
+      "result": "issue",
+      "covered": [
+        "X",
+        "Y"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "op": "request",
+      "args": [
+        1,
+        "Z"
+      ],
+      "result": "issue",
+      "covered": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "bills": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    }
+  ]
+}

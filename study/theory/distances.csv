@@ -1,0 +1,5 @@
+n,graphs,ordered_pairs,unreachable,only_full,both_equal,both_threshold_slower,max_finite_lag
+2,4,4,2,0,2,0,0
+3,64,192,72,16,104,0,0
+4,4096,24576,6144,4160,14272,0,0
+5,1048576,10485760,1536000,2485248,6456320,8192,1

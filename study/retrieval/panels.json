@@ -1,0 +1,22 @@
+{
+  "scifact": {
+    "rows": 720000,
+    "no_contacts": 710,
+    "windows": 3600,
+    "mean_edges": 11.369444444444444,
+    "mean_dup": 0.3990833333333333,
+    "median_dup": 0.4,
+    "min_dup": 0.15833333333333333,
+    "max_dup": 0.6666666666666667
+  },
+  "nfcorpus": {
+    "rows": 775200,
+    "no_contacts": 781,
+    "windows": 3876,
+    "mean_edges": 11.489680082559339,
+    "mean_dup": 0.36406437941192604,
+    "median_dup": 0.4,
+    "min_dup": 0.0,
+    "max_dup": 0.7083333333333333
+  }
+}

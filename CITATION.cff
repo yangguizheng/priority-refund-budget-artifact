@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or artifact, please cite the accompanying paper."
+title: "Reclaiming Duplicate Charges in Distributed Agent Retrieval"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-13
+authors:
+  - family-names: "Author"
+    given-names: "Anonymous"
